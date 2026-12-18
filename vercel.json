@@ -1,0 +1,14 @@
+{
+  "outputDirectory": "public",
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/game.html"
+    },
+    {
+      "source": "/game",
+      "destination": "/game.html"
+    }
+  ]
+}
